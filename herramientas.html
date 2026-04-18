@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pantallas con Sentido | Herramientas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark"></span><span>Pantallas con Sentido</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="top-nav">
+        <a href="index.html">Inicio</a>
+        <a href="articulos.html">Artículos</a>
+        <a href="recursos.html">Recursos</a>
+        <a href="herramientas.html" class="active">Herramientas</a>
+        <a href="test.html">Test</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="section page-hero">
+      <div class="container">
+        <span class="eyebrow">Catálogo curado</span>
+        <h1>Herramientas educativas</h1>
+        <p class="lead">Una selección de aplicaciones y plataformas para aprender jugando, crear y explorar con sentido.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters card">
+          <strong>Filtrar por categoría</strong>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="programacion">Programación</button>
+            <button class="filter-btn" data-filter="matematicas">Matemáticas</button>
+            <button class="filter-btn" data-filter="ciencia">Ciencia</button>
+            <button class="filter-btn" data-filter="lectura">Lectura</button>
+          </div>
+        </div>
+
+        <div class="tools-grid" id="toolsGrid">
+          <article class="card tool-card" data-category="programacion">
+            <span class="pill">Programación</span>
+            <h3>Scratch</h3>
+            <p>Entorno creativo para aprender lógica, historias interactivas y pensamiento computacional.</p>
+            <div class="meta">Edad sugerida: 8+</div>
+            <a class="btn btn-primary" href="https://scratch.mit.edu/" target="_blank" rel="noopener noreferrer">Explorar herramienta</a>
+          </article>
+          <article class="card tool-card" data-category="matematicas">
+            <span class="pill">Matemáticas</span>
+            <h3>Prodigy Math</h3>
+            <p>Práctica adaptativa de matemáticas con dinámicas de juego y seguimiento progresivo.</p>
+            <div class="meta">Edad sugerida: 6 a 14</div>
+            <a class="btn btn-primary" href="https://www.prodigygame.com/" target="_blank" rel="noopener noreferrer">Explorar herramienta</a>
+          </article>
+          <article class="card tool-card" data-category="ciencia">
+            <span class="pill">Ciencia</span>
+            <h3>NASA Kids' Club</h3>
+            <p>Experiencias lúdicas para aprender sobre espacio, exploración y curiosidad científica.</p>
+            <div class="meta">Edad sugerida: 5 a 12</div>
+            <a class="btn btn-primary" href="https://www.nasa.gov/learning-resources/nasa-kids-club/" target="_blank" rel="noopener noreferrer">Explorar herramienta</a>
+          </article>
+          <article class="card tool-card" data-category="lectura">
+            <span class="pill">Lectura</span>
+            <h3>Epic!</h3>
+            <p>Biblioteca digital infantil con audiolibros, lectura guiada y exploración por intereses.</p>
+            <div class="meta">Edad sugerida: 4 a 12</div>
+            <a class="btn btn-primary" href="https://www.getepic.com/" target="_blank" rel="noopener noreferrer">Explorar herramienta</a>
+          </article>
+          <article class="card tool-card" data-category="matematicas">
+            <span class="pill">Matemáticas</span>
+            <h3>Khan Academy Kids</h3>
+            <p>Aprendizaje temprano con actividades de numeración, lenguaje, lógica y regulación emocional.</p>
+            <div class="meta">Edad sugerida: 2 a 8</div>
+            <a class="btn btn-primary" href="https://learn.khanacademy.org/khan-academy-kids/" target="_blank" rel="noopener noreferrer">Explorar herramienta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html">Pantallas con Sentido</a></div></div></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

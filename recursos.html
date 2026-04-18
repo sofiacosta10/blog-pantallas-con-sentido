@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pantallas con Sentido | Recursos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark"></span><span>Pantallas con Sentido</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="top-nav">
+        <a href="index.html">Inicio</a>
+        <a href="articulos.html">Artículos</a>
+        <a href="recursos.html" class="active">Recursos</a>
+        <a href="herramientas.html">Herramientas</a>
+        <a href="test.html">Test</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="section page-hero">
+      <div class="container">
+        <span class="eyebrow">Noticias y evidencia</span>
+        <h1>Fuentes confiables y orientación práctica</h1>
+        <p class="lead">Estudios, guías y referencias para entender mejor el impacto de la tecnología en el desarrollo infantil.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cards-grid">
+          <article class="card study-card">
+            <h3>UNESCO</h3>
+            <p>Tecnología y educación: reflexiones sobre el rol pedagógico y el uso significativo de herramientas digitales.</p>
+            <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://www.unesco.org/en/articles/digital-learning-and-transformation-education">Visitar fuente</a>
+          </article>
+          <article class="card study-card">
+            <h3>UNICEF</h3>
+            <p>Estado Mundial de la Infancia y transformación digital con enfoque de derechos para niñas, niños y adolescentes.</p>
+            <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://www.unicef.org/reports/state-of-worlds-children/2024">Visitar fuente</a>
+          </article>
+          <article class="card study-card">
+            <h3>Google Scholar</h3>
+            <p>Búsqueda académica sobre el impacto de la luz azul y la exposición nocturna en sueño y fatiga visual.</p>
+            <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/scholar?q=blue+light+children+sleep+screen+time">Visitar fuente</a>
+          </article>
+          <article class="card study-card">
+            <h3>Common Sense Media</h3>
+            <p>Guía para familias sobre redes sociales y tendencias digitales con recomendaciones de acompañamiento.</p>
+            <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://www.commonsensemedia.org/articles/parents-ultimate-guide-to-social-media">Visitar fuente</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-bg">
+      <div class="container calculator-layout">
+        <div>
+          <span class="eyebrow">Calculadora de tiempo</span>
+          <h2>Estimador informativo de exposición diaria</h2>
+          <p>Herramienta orientativa para reflexionar sobre el uso diario de pantallas en casa, inspirada en recomendaciones de salud y equilibrio ocupacional.</p>
+        </div>
+        <form id="timeCalcForm" class="card calculator-card">
+          <label>
+            <span>Edad del niño o niña</span>
+            <select id="ageGroup">
+              <option value="0-2">0 a 2 años</option>
+              <option value="3-5">3 a 5 años</option>
+              <option value="6-12">6 a 12 años</option>
+              <option value="13+">13+ años</option>
+            </select>
+          </label>
+          <label>
+            <span>Minutos estimados de pantalla al día</span>
+            <input type="number" id="dailyMinutes" min="0" max="1440" value="60" />
+          </label>
+          <button type="submit" class="btn btn-primary">Calcular orientación</button>
+          <div id="calcResult" class="result-box" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html">Pantallas con Sentido</a></div></div></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

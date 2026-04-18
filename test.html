@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pantallas con Sentido | Test interactivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark"></span><span>Pantallas con Sentido</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="top-nav">
+        <a href="index.html">Inicio</a>
+        <a href="articulos.html">Artículos</a>
+        <a href="recursos.html">Recursos</a>
+        <a href="herramientas.html">Herramientas</a>
+        <a href="test.html" class="active">Test</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="section page-hero">
+      <div class="container">
+        <span class="eyebrow">Evaluación breve</span>
+        <h1>Test interactivo de uso de pantallas en el hogar</h1>
+        <p class="lead">Responde 6 preguntas para obtener una orientación general y consejos personalizados.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container quiz-layout">
+        <div class="progress-card card">
+          <div class="progress-label"><span>Progreso</span><strong id="progressText">1 / 6</strong></div>
+          <div class="progress-bar"><span id="progressFill"></span></div>
+        </div>
+        <div class="card quiz-card">
+          <div id="quizContainer"></div>
+          <div class="quiz-actions">
+            <button id="prevBtn" class="btn btn-secondary" type="button">Anterior</button>
+            <button id="nextBtn" class="btn btn-primary" type="button">Siguiente</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html">Pantallas con Sentido</a></div></div></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
